@@ -2,15 +2,15 @@
 
 ## Business Requirements
 
-- An MVP of a Kanban style Project Management application as a web app  
-- The web app should only have 1 board
-- The board has fixed 5 columns that can be renamed  
-- Each card has a title and details only
-- Drag and drop interface to move cards between columns
-- Add a new card to a column; delete an existing card
-- No more functionality: no archive, no search/filter. Keep it simple.
-- The priority is a slick, professional, gorgeous UI/UX with very simple features
-- The app should open with dummy data populated for the single board
+- Build an MVP Kanban web app focused on one board only.
+- The app includes exactly 5 columns on that board.
+- Column names are editable by the user.
+- Each card includes only two fields: `title` and `details`.
+- Users can drag and drop cards between columns.
+- Users can add a card to any column and delete any existing card.
+- The app loads with dummy data pre-populated on first render.
+- Out of scope for MVP: archive, search, filtering, advanced workflows, and any extra features.
+- Prioritize a slick, professional UI/UX while keeping functionality intentionally simple.
 
 ## Technical Details
 
